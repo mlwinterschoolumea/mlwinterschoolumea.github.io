@@ -29,7 +29,7 @@ _Monowar Bhuyan, Julian Mendez, and Virginia Dignum_
 # Status Updates on the Winter School
 
 **1 December 2026: Registration opens**
-This registration form is for those who are neither WASP nor WASP-HS students.
+This registration form is for those who are **neither WASP nor WASP-HS students**.
 WASP and WASP-HS students will receive a personal invitation to register and must not use this form.
 
 - Register for the Winter School via [this link](form.html).
