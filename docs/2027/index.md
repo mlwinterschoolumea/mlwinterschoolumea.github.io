@@ -19,7 +19,7 @@ We look forward to welcoming you to Umeå in April 2027!
 
 _Monowar Bhuyan, Julian Mendez, and Virginia Dignum_
 
-[Responsible AI Group](https://www.umu.se/en/research/groups/responsible-artificial-intelligence/)
+[Responsible AI Group][rai-group]
 
 ![Aurora](images/Norrsken_3108_161013_MPN.jpg) _©_ _Mattias Pettersson_
 
@@ -30,7 +30,7 @@ _Monowar Bhuyan, Julian Mendez, and Virginia Dignum_
 This registration form is for those who are neither WASP nor WASP-HS students.
 WASP and WASP-HS students will receive a personal invitation to register and must not use this form.
 
-- Register for the Winter School via [Link](form.html).
+- Register for the Winter School via [this link](form.html).
 
 Deadline for registration: **28 February 2027**
 
@@ -70,12 +70,12 @@ _Universum_.
 
 Hörsal HUM.D.230 - Hohaj
 
-[Map by MazeMap](https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=Humanisthuset-2-0056)
+[Map by MazeMap][hum-d-230]
 
 
 ### 08 April (Poster Session)
 
-[Map by MazeMap](https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=MIT-huset-A2.11.15)
+[Map by MazeMap][mit-place]
 
 
 # Accommodation
@@ -85,23 +85,25 @@ These are not the only options and more hotels are available.
 Please visit the links to finalize your bookings directly with the hotels.
 Note that Umeå University has no booking agreements with any of the hotels.
 
-- [Comfort Hotel Umeå City](https://www.choicehotels.com/sweden/umea/comfort-inn-hotels/se135)
-- [Clarion Hotel Umeå](https://www.choicehotels.com/sweden/umea/clarion-hotels/se142)
-- [Stora Hotellet](https://storahotelletumea.se/)
-- [U&Me Hotel](https://umehotel.se/)
-- [Norrland YMCA Hostel Umeå](https://www.ny-hostel.se/)
+- [Comfort Hotel Umeå City][comfort-hotel]
+- [Clarion Hotel Umeå][clarion-hotel]
+- [Stora Hotellet][stora-hotellet]
+- [U&Me Hotel][ume-hotel]
+- [Norrland YMCA Hostel Umeå][ymca-hotel]
 
 
 # Poster submission
 
 If you are interested in presenting a poster, it must be relevant to the Winter School's theme.
-To confirm its relevance, please submit an abstract (maximum **500 characters**) by **28 February 2027** using the [online submission form](form.html).
+To confirm its relevance, please submit an abstract (maximum **500 characters**) by **28 February 2027** using
+the [online submission form](form.html).
 This will also help us estimate how many posters will be presented at the poster session.
 Further instructions on how to upload your digital poster will follow later.
 
 **Important:** Please remember to bring a printed poster in **A1 portrait format** to the event.
 
-You have creative freedom in designing the layout, but please ensure that you use clear and easily readable fonts and font sizes, as well as legible color contrasts.
+You have creative freedom in designing the layout, but please ensure that you use clear and easily readable fonts and
+font sizes, as well as legible color contrasts.
 We recommend using Arial or a similar sans-serif font.
 
 There will also be a **Best Poster Award**.
@@ -112,5 +114,23 @@ There will also be a **Best Poster Award**.
 If you have any questions, please feel free to contact Julian Mendez
 ([julian.mendez@cs.umu.se](mailto:julian.mendez@cs.umu.se)) or Monowar Bhuyan
 ([monowar@cs.umu.se](mailto:monowar@cs.umu.se)).
+
+---
+
+[rai-group]: https://www.umu.se/en/research/groups/responsible-artificial-intelligence/
+
+[hum-d-230]: https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=Humanisthuset-2-0056
+
+[mit-place]: https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=MIT-huset-A2.11.15
+
+[comfort-hotel]: https://www.choicehotels.com/sweden/umea/comfort-inn-hotels/se135
+
+[clarion-hotel]: https://www.choicehotels.com/sweden/umea/clarion-hotels/se142
+
+[stora-hotellet]: https://storahotelletumea.se
+
+[ume-hotel]: https://umehotel.se
+
+[ymca-hotel]: https://www.ny-hostel.se
 
 
