@@ -86,9 +86,9 @@ MIT-Place / MIT Ljusgården
 
 # Accommodation
 
-You may find hotels for recommendation and booking links below.
-These are not the only options and more hotels are available.
-Please visit the links to finalize your bookings directly with the hotels.
+Below is a list of recommended hotels and their booking links.
+Please note that other accommodations are also available in Umeå.
+Follow the links to finalize your reservation directly with the hotel.
 Note that Umeå University has no booking agreements with any of the hotels.
 
 - [Comfort Hotel Umeå City][comfort-hotel]
