@@ -22,7 +22,7 @@ Winter School on ELSAI and AS
 
 | Time        | Topics                                                                                 | Remarks |
 |-------------|----------------------------------------------------------------------------------------|---------|
-| 11:30–12:00 | Registration and Welcome                                                               |         |
+| 11:00–12:00 | Registration and Welcome                                                               |         |
 |             | Lunch 12:00–13:00                                                                      |         |
 | 13:00–13:10 | Welcome by Virginia Dignum and Monowar Bhuyan  <br>**Introduction and Practicalities** |         |
 | 13:10–14:00 | Lecture 1:                                                                             |         |
@@ -60,7 +60,7 @@ Aurora walk: 18:30–21:00 (optional)
 | 8:30–9:45   | Lecture 7:                    |         |
 |             | Coffee Break 9:45–10:15       |         |
 | 10:15–11:45 | Lecture 8:                    |         |
-| 11:45–12:00 | Summary and Closing           |         |
-|             | Lunch Break 12:00–13:00       |         |
+|             | Lunch Break 11:45–12:45       |         |
+| 12:45–13:45 | Lecture 9:                    |         |
 
 

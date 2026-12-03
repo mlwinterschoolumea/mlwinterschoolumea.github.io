@@ -19,23 +19,18 @@ We look forward to welcoming you to Umeå in April 2027!
 
 _Monowar Bhuyan, Julian Mendez, and Virginia Dignum_
 
-[Responsible AI Group](https://www.umu.se/en/research/groups/responsible-artificial-intelligence/)
+[Responsible AI Group][rai-group]
 
 ![Aurora](images/Norrsken_3108_161013_MPN.jpg) _©_ _Mattias Pettersson_
 
 
 # Status Updates on the Winter School
 
-**1 November 2026:** The preliminary program of the Winter School is published and can be viewed
-under [Schedule](schedule.html).
-
 **1 December 2026: Registration opens**
-(Read the instructions carefully before you register)
+This registration form is for those who are neither WASP nor WASP-HS students.
+WASP and WASP-HS students will receive a personal invitation to register and must not use this form.
 
-- **Non-WASP participants**: Register for the Winter School via [Link](form.html).
-- **WASP-HS students**: Participants register via [Link](form.html).
-- **WASP students**: Register using the personal registration links sent to them in the
-  invitation for the spring semester courses.
+- Register for the Winter School via [this link](form.html).
 
 Deadline for registration: **28 February 2027**
 
@@ -62,8 +57,7 @@ The registration fee will be utilized to cover the logistics and offer meals dur
 # Arrival at the venue
 
 The Winter School on ELSAI and AS will take place at Umeå University: 07–09 April 2027 in Hörsal HUM.D.230 - Hohaj.
-This is located close to the Universum Bus stop. Several parking spots of the university are located close to the
-Universum.
+This is located close to the Universum Bus stop. Several parking spots of the university are located close to Universum.
 By public transport, the best way to reach the university from the city center is to take bus lines 2, 5, 8 or 9 to the
 bus stop _Universum_, or bus 1 to the bus stop _Samhällsvetarhuset_.
 In both cases, the travel time is about 10 minutes. If you prefer to walk, then it takes around 35 minutes.
@@ -76,39 +70,43 @@ _Universum_.
 
 Hörsal HUM.D.230 - Hohaj
 
-[Map by MazeMap](https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=Humanisthuset-2-0056)
+[Map by MazeMap][hum-d-230]
 
 
 ### 08 April (Poster Session)
 
-[Map by MazeMap](https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=MIT-huset-A2.11.15)
+[Map by MazeMap][mit-place]
 
 
 # Accommodation
 
 You may find hotels for recommendation and booking links below.
+These are not the only options and more hotels are available.
 Please visit the links to finalize your bookings directly with the hotels.
 Note that Umeå University has no booking agreements with any of the hotels.
 
-- [Comfort Hotel Umeå City](https://www.choicehotels.com/sweden/umea/comfort-inn-hotels/se135)
-- [Clarion Hotel Umeå](https://www.choicehotels.com/sweden/umea/clarion-hotels/se142)
-- [Stora Hotellet](https://storahotelletumea.se/)
-- [U&Me Hotel](https://umehotel.se/)
-- [Norrland YMCA Hostel Umeå](https://www.ny-hostel.se/)
+- [Comfort Hotel Umeå City][comfort-hotel]
+- [Clarion Hotel Umeå][clarion-hotel]
+- [Stora Hotellet][stora-hotellet]
+- [U&Me Hotel][ume-hotel]
+- [Norrland YMCA Hostel Umeå][ymca-hotel]
 
 
-# Submission of poster
+# Poster submission
 
-If you are interested in submitting a poster, it must be relevant to the School theme. To confirm its relevance, please
-submit an abstract (maximum **1000 characters**) before **28 February 2027**, using
+If you are interested in presenting a poster, it must be relevant to the Winter School's theme.
+To confirm its relevance, please submit an abstract (maximum **500 characters**) by **28 February 2027** using
 the [online submission form](form.html).
-Information on how to upload your poster will follow in due time.
-This will help us estimate how many posters will be presented at the poster session.
+This will also help us estimate how many posters will be presented at the poster session.
+Further instructions on how to upload your digital poster will follow later.
 
-**Important:** Please make sure that you bring a printed poster in **size A1** for the event itself.
+**Important:** Please remember to bring a printed poster in **A1 portrait format** to the event.
 
-You have creative freedom in designing the layout, but please ensure the use of clear and easily readable fonts and font
-sizes, as well as legible color contrasts.
+You have creative freedom in designing the layout, but please ensure that you use clear and easily readable fonts and
+font sizes, as well as legible color contrasts.
+We recommend using Arial or a similar sans-serif font.
+
+There will also be a **Best Poster Award**.
 
 
 # Contact information
@@ -116,5 +114,23 @@ sizes, as well as legible color contrasts.
 If you have any questions, please feel free to contact Julian Mendez
 ([julian.mendez@cs.umu.se](mailto:julian.mendez@cs.umu.se)) or Monowar Bhuyan
 ([monowar@cs.umu.se](mailto:monowar@cs.umu.se)).
+
+---
+
+[rai-group]: https://www.umu.se/en/research/groups/responsible-artificial-intelligence/
+
+[hum-d-230]: https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=Humanisthuset-2-0056
+
+[mit-place]: https://use.mazemap.com/?campusid=289&sharepoitype=identifier&sharepoi=MIT-huset-A2.11.15
+
+[comfort-hotel]: https://www.choicehotels.com/sweden/umea/comfort-inn-hotels/se135
+
+[clarion-hotel]: https://www.choicehotels.com/sweden/umea/clarion-hotels/se142
+
+[stora-hotellet]: https://storahotelletumea.se
+
+[ume-hotel]: https://umehotel.se
+
+[ymca-hotel]: https://www.ny-hostel.se
 
 
