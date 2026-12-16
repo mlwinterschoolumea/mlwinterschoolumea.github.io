@@ -18,38 +18,38 @@ Winter School on ELSAI and AS
 ### Program
 
 
-### Day 1 — 7 April 2027
+### Day 1 — 07 April 2027
 
 | Time        | Topics                                                                                  | Remarks |
 |-------------|-----------------------------------------------------------------------------------------|---------|
 | 11:00–12:00 | Registration and Welcome                                                                |         |
-|             | Lunch 12:00–13:00                                                                       |         |
+|             | Lunch Break 12:00–13:00                                                                 |         |
 | 13:00–13:10 | **Introduction and Practicalities**<br/>*Welcome by Virginia Dignum and Monowar Bhuyan* |         |
-| 13:10–14:10 | Lecture 1: **Responsibility in the Era of GenAI** <br/>*Virginia Dignum*                |         |
+| 13:10–14:10 | Lecture 1: **Responsibility in the Era of GenAI**<br/>*Virginia Dignum*                 |         |
 |             | Coffee Break 14:10–14:40 (outside HUM.D.230)                                            |         |
-| 14:40–16:30 | Training 1: **RAI Themis 2.0 (Game)** <br/>*Mattias Brännström*                         |         |
+| 14:40–16:30 | Training 1: **RAI Themis 2.0 (Game)**<br/>*Mattias Brännström*                          |         |
 
 **Joint dinner and networking:** 18:30–22:00 at **Orangeriet**, Umeå City Center
 
 
-### Day 2 — 8 April 2027
+### Day 2 — 08 April 2027
 
-| Time        | Topics                                                                                        | Remarks |
-|-------------|-----------------------------------------------------------------------------------------------|---------|
-| 8:30–9:20   | Lecture 2: **Alignment with what values, and power?**<br/>*Dimitri Cohello*                   |         |
-| 9:25–10:15  | Lecture 3: **Between legal and (non)responsible AI**<br/>*Rachele Carli*                      |         |
-|             | Coffee Break 10:15–11:15 (outside HUM.D.230)                                                  |         |
-| 11:15–12:00 | Lecture 4: **Socio-Technical ML Systems**<br/>*Monowar Bhuyan*                                |         |
-|             | Lunch 12:00–13:00                                                                             |         |
-| 13:00–14:30 | Lecture 5 / Training 2: **Situated Knowledge I**<br/>*Pedro Sanches and Tatyana Sarayeva*     |         |
-|             | Coffee Break 14:30–15:00 (outside HUM.D.230)                                                  |         |
-| 15:00–16:30 | Training 3: **Q0 Assessment** <br/>*Tatjana Titareva*                                         |         |
-| 16:30–18:30 | **Posters Presentation and Snacks**<br/>Venue: MIT-huset, MIT Place, <br/>“Best poster award” |         |
+| Time        | Topics                                                                                    | Remarks |
+|-------------|-------------------------------------------------------------------------------------------|---------|
+| 8:30–9:20   | Lecture 2: **Alignment with what values, and power?**<br/>*Dimitri Cohello*               |         |
+| 9:25–10:15  | Lecture 3: **Between legal and (non)responsible AI**<br/>*Rachele Carli*                  |         |
+|             | Coffee Break 10:15–11:15 (outside HUM.D.230)                                              |         |
+| 11:15–12:00 | Lecture 4: **Socio-Technical ML Systems**<br/>*Monowar Bhuyan*                            |         |
+|             | Lunch Break 12:00–13:00                                                                   |         |
+| 13:00–14:30 | Lecture 5 / Training 2: **Situated Knowledge I**<br/>*Pedro Sanches and Tatyana Sarayeva* |         |
+|             | Coffee Break 14:30–15:00 (outside HUM.D.230)                                              |         |
+| 15:00–16:30 | Training 3: **Q0 Assessment**<br/>*Tatjana Titareva*                                      |         |
+| 16:30–18:30 | **Poster Session and Snacks**<br/>Venue: MIT-huset, MIT Place, <br/>“Best poster award”   |         |
 
-Chasing aurora: 18:30–21:00 (optional)
+**Chasing the aurora**: 18:30–21:00 (optional)
 
 
-### Day 3 — 9 April 2027
+### Day 3 — 09 April 2027
 
 | Time        | Topics                                                                                                                          | Remarks |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------|---------|
